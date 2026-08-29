@@ -11,7 +11,8 @@ const defaultConfig = {
         { name: 'GitHub', url: 'https://github.com' },
         { name: 'Reddit', url: 'https://reddit.com' },
         { name: 'Amazon Luna', url: 'https://luna.amazon.de/claims/home' },
-        { name: 'Epic Games', url: 'https://store.epicgames.com' }
+        { name: 'Epic Games', url: 'https://store.epicgames.com' },
+        { name: 'wttr.in', url: 'https://wttr.in/' }
     ]
 };
 
