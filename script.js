@@ -146,7 +146,7 @@ async function fetchWeather() {
         const icon = weatherMap[current.weathercode] || '❓';
         
         // Anzeigen
-        weatherDiv.innerHTML = `📍 Neumünster<br>Temp: ${current.temperature_2m}°C<br>${icon}<br>Wind: ${current.wind_speed_10m} km/h`;
+        weatherDiv.innerHTML = `Temp: ${current.temperature_2m}°C ${icon} Wind: ${current.wind_speed_10m} km/h`;
 
     } catch (error) {
         console.error('Wetter-Fehler:', error);
