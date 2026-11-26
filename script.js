@@ -4,15 +4,16 @@ const defaultConfig = {
     searchEngine: 'https://www.startpage.com/sp/search?query=%s',
     links: [
         { name: 'StartPage', url: 'https://www.startpage.com' },
-        { name: 'DuckDuckGo', url: 'https://duckduckgo.com/' },
-        { name: 'Qwant', url: 'https://www.qwant.com/' },
+        { name: 'DuckDuckGo', url: 'https://duckduckgo.com' },
+        { name: 'Qwant', url: 'https://www.qwant.com' },
         { name: 'Ecosia', url: 'https://www.ecosia.org/' },
         { name: 'Wikipedia', url: 'https://wikipedia.org' },
         { name: 'GitHub', url: 'https://github.com' },
         { name: 'Reddit', url: 'https://reddit.com' },
         { name: 'Amazon Luna', url: 'https://luna.amazon.de/claims/home' },
         { name: 'Epic Games', url: 'https://store.epicgames.com' },
-        { name: 'wttr.in', url: 'https://wttr.in/' }
+        { name: 'Duck.ai', url: 'https://duck.ai/' },
+        { name: 'Z.ai', url: 'https://chat.z.ai/' }
     ]
 };
 
@@ -146,7 +147,7 @@ async function fetchWeather() {
         const icon = weatherMap[current.weathercode] || '❓';
         
         // Anzeigen
-        weatherDiv.innerHTML = `Temp: ${current.temperature_2m}°C ${icon} Wind: ${current.wind_speed_10m} km/h`;
+        weatherDiv.innerHTML = `Ort: Neumünster ${icon} Temp: ${current.temperature_2m}°C Wind: ${current.wind_speed_10m} km/h`;
 
     } catch (error) {
         console.error('Wetter-Fehler:', error);

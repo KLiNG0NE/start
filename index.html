@@ -13,13 +13,13 @@
 
     <!-- Hauptinhalt -->
     <main id="content">
-        <!-- Uhr (Optional, aber schön für eine Startseite) -->
+        <!-- Uhr -->
         <div id="clock"></div>
-        <!--Wetter -->
-        <div id="weather">Wetter wird geladen …</div>
+        <!-- Wetter -->
+        <div id="weather">Wetter wird geladen …</div>
         <!-- Suchleiste -->
         <form id="search-form" autocomplete="off">
-            <input type="text" id="search-input" placeholder="Suche …" required>
+            <input type="text" id="search-input" placeholder="Suchbegriff eingeben …" required>
             <button type="submit">Suchen</button>
         </form>
 
@@ -37,9 +37,15 @@
             <h2>Einstellungen</h2>
             
             <div class="setting-group">
+                <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;">
+                    <input type="checkbox" id="show-weather-checkbox"> Wetter anzeigen
+                </label>
+            </div>
+
+            <div class="setting-group">
                 <label>Hintergrundbild (URL):</label>
                 <input type="text" id="bg-url-input" placeholder="https://picsum.photos/1920/1080">
-                <small>Oder wähle eine lokale Datei (Achtung: Sehr große Bilder (>5 MB) überschreiten das Speicherlimit):</small>
+                <small>Oder lokale Datei wählen. (Achtung: Sehr große Bilder (>5 MB) überschreiten das Speicherlimit):</small>
                 <input type="file" id="bg-file-input" accept="image/*">
             </div>
 
